@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#050505"/>
+  <circle cx="970" cy="120" r="260" fill="#ff003c" opacity=".26"/>
+  <circle cx="180" cy="520" r="240" fill="#ff003c" opacity=".15"/>
+  <text x="90" y="235" fill="#fff" font-family="Arial, sans-serif" font-size="86" font-weight="800">Poltrona 42</text>
+  <text x="94" y="322" fill="#ff003c" font-family="Arial, sans-serif" font-size="42" font-weight="700">Filmes e séries pelo Telegram</text>
+  <text x="96" y="390" fill="#ddd" font-family="Arial, sans-serif" font-size="30">Sem anúncios. Atualizações todos os dias.</text>
+</svg>

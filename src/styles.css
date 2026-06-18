@@ -1,0 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #050505;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  background: #050505;
+  color: #fff;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.hero-mask {
+  background:
+    radial-gradient(circle at 50% 45%, rgba(255, 0, 60, 0.18), transparent 35%),
+    linear-gradient(180deg, rgba(5, 5, 5, 0.15), #050505 92%),
+    linear-gradient(90deg, rgba(5, 5, 5, 0.94), rgba(5, 5, 5, 0.25), rgba(5, 5, 5, 0.94));
+}
+
+.poster-track {
+  display: flex;
+  width: max-content;
+  gap: 1rem;
+  animation: marquee 72s linear infinite;
+}
+
+.poster-track.reverse {
+  animation-direction: reverse;
+  animation-duration: 82s;
+}
+
+@keyframes marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.catalog-swiper .swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+
+.noise::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.18;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+}
+
+.glow-button {
+  position: relative;
+  overflow: hidden;
+}
+
+.glow-button::after {
+  content: "";
+  position: absolute;
+  inset: -60% -25%;
+  background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,.65), transparent 65%);
+  transform: translateX(-120%) rotate(12deg);
+  animation: shine 3.4s ease-in-out infinite;
+}
+
+@keyframes shine {
+  45%, 100% {
+    transform: translateX(135%) rotate(12deg);
+  }
+}
+
+.red-border {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: linear-gradient(180deg, rgba(255,255,255,.075), rgba(255,255,255,.025));
+}
+
+.red-border:hover {
+  border-color: rgba(255, 0, 60, 0.7);
+  box-shadow: 0 20px 70px rgba(255, 0, 60, 0.16);
+}
+
+@media (max-width: 640px) {
+  .poster-track {
+    gap: .65rem;
+    animation-duration: 54s;
+  }
+}
